@@ -26,11 +26,11 @@ class _ConditionScreenState extends State<ConditionScreen> {
   String? _lastNH3Rec;
   String? _lastCO2Rec;
 
-  final String espIPco2 = 'http://192.168.1.20';
-  final String espIPammonia = 'http://192.168.1.19';
+  final String espIPco2 = 'http://10.154.106.16';
+  final String espIPammonia = 'http://10.154.106.40';
 
   final Telephony telephony = Telephony.instance;
-  final String phoneNumber = "639086504117"; // target number
+  final String phoneNumber = "639086504117";
 
   @override
   void initState() {
